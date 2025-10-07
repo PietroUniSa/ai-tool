@@ -1,0 +1,5 @@
+# Ignora credenziali Google
+service_account.json.json
+service_account.json
+*.key
+*.pem

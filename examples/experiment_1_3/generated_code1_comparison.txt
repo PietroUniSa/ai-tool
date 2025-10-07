@@ -1,0 +1,13 @@
+Il **Codice 2** è più corretto e robusto rispetto al **Codice 1** per i seguenti motivi:
+
+1. **Gestione degli Errori**: Il Codice 2 gestisce meglio gli errori e le condizioni di input non valide. Ad esempio, controlla se l'importo del prelievo è positivo e se il saldo è sufficiente, fornendo messaggi di errore appropriati.
+
+2. **Feedback Utente**: Fornisce un feedback immediato all'utente tramite stampe, il che è utile per il debug e l'interazione utente.
+
+3. **Informazioni Aggiuntive**: Include un numero di conto, che è una caratteristica realistica e utile per un'applicazione bancaria.
+
+4. **Struttura del Codice**: Segue una struttura chiara e leggibile, con metodi ben definiti e un esempio di utilizzo nel blocco `if __name__ == "__main__":`, che è una best practice per testare il codice.
+
+5. **Aderenza alle Best Practice**: Utilizza nomi di metodi e variabili che seguono le convenzioni Python, migliorando la leggibilità e la manutenzione del codice.
+
+In sintesi, il Codice 2 offre una gestione degli errori più completa e un'interfaccia utente più informativa, rendendolo più adatto per un'applicazione reale.

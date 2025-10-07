@@ -1,0 +1,11 @@
+Il **Codice 2** è migliore rispetto al **Codice 1** per diversi motivi:
+
+1. **Documentazione**: Il Codice 2 include docstring per ogni metodo, migliorando la leggibilità e la comprensione del codice. Questo è fondamentale per la manutenzione e l'uso da parte di altri sviluppatori.
+
+2. **Riusabilità**: Il metodo `ottieni_saldo` nel Codice 2 restituisce il saldo senza stampare direttamente, rendendo il metodo più versatile e riutilizzabile in diversi contesti senza dipendere dall'output su console.
+
+3. **Rappresentazione in stringa**: Il Codice 2 implementa il metodo `__str__`, che fornisce una rappresentazione in stringa del conto bancario, utile per il debug e la visualizzazione.
+
+4. **Aderenza alle best practice**: Il Codice 2 utilizza un controllo degli argomenti più chiaro e messaggi di errore più espliciti, migliorando l'esperienza utente e la gestione degli errori.
+
+In sintesi, il Codice 2 è più robusto e aderente alle best practice di programmazione Python.
